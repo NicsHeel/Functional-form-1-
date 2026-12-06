@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#registerForm {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background-color: white;
+    border: 2px solid #2563eb;
+
+    box-shadow: 0 5px 20px rgba(37, 99, 235, 0.12);
+}
+
+#registerForm h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+#registerForm label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+#registerForm input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #bfdbfe;
+    border-radius: 0;
+
+    outline: none;
+    font-size: 14px;
+}
+
+#registerForm input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+}
+
+#registerForm button {
+    margin-top: 12px;
+    padding: 13px;
+
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 0;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#registerForm button:hover {
+    background-color: #1d4ed8;
+}
+
+#loginLink {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+}
+
+#loginLink a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#loginLink a:hover {
+    text-decoration: underline;
+}
+
+/* TABLET */
+@media screen and (min-width: 600px) and (max-width: 1023px) {
+    #registerForm {
+        max-width: 430px;
+        padding: 40px;
+    }
+}
+
+/* PC */
+@media screen and (min-width: 1024px) {
+    #registerForm {
+        max-width: 450px;
+        padding: 45px;
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 599px) {
+    body {
+        padding: 15px;
+    }
+
+    #registerForm {
+        max-width: 100%;
+        padding: 25px;
+    }
+}

@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#loginForm {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background-color: white;
+    border: 2px solid #2563eb;
+
+    box-shadow: 0 5px 20px rgba(37, 99, 235, 0.12);
+}
+
+#loginForm h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+#loginForm label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+#loginForm input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #bfdbfe;
+    border-radius: 0;
+
+    outline: none;
+    font-size: 14px;
+}
+
+#loginForm input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+}
+
+/* FORGOT PASSWORD */
+#forgotPassword {
+    align-self: flex-end;
+    color: #2563eb;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+#forgotPassword:hover {
+    text-decoration: underline;
+}
+
+#loginForm button {
+    margin-top: 12px;
+    padding: 13px;
+
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 0;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#loginForm button:hover {
+    background-color: #1d4ed8;
+}
+
+/* CREATE ACCOUNT */
+#createAccount {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+}
+
+#createAccount a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#createAccount a:hover {
+    text-decoration: underline;
+}
+
+/* TABLET */
+@media screen and (min-width: 600px) and (max-width: 1023px) {
+    #loginForm {
+        max-width: 430px;
+        padding: 40px;
+    }
+}
+
+/* PC */
+@media screen and (min-width: 1024px) {
+    #loginForm {
+        max-width: 450px;
+        padding: 45px;
+    }
+}
+
+/* CELULAR */
+@media screen and (max-width: 599px) {
+    body {
+        padding: 15px;
+    }
+
+    #loginForm {
+        max-width: 100%;
+        padding: 25px;
+    }
+}
